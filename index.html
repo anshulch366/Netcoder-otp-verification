@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Netcoder — SMS Verification</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <section class="otp-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="visual-panel">
+      <img src="img/What%20Makes%20a%20Good%20Logo.webp" alt="What makes a good logo">
+      <div class="visual-shade"></div>
+      <div class="visual-copy">
+        <p>YOUR NEXT CHAPTER STARTS HERE</p>
+        <h2>Skills that move<br>your future forward.</h2><span>Learn. Build. Grow.</span>
+      </div>
+    </div>
+    <div class="form-panel">
+      <button class="close" type="button" aria-label="Close verification dialog">×</button>
+      <div class="form-content">
+        <p class="modal-label"><span class="lock-icon">✓</span> SECURE VERIFICATION</p>
+        <h1 id="modal-title">Verify your number</h1>
+        <p class="description">Enter the 6-digit code we sent by SMS to<br class="desktop-break"> <strong>+91
+            6230779616</strong></p>
+        <form id="otp-form">
+          <label class="code-label" for="digit-1">Verification code</label>
+          <div class="otp-inputs" aria-label="6 digit verification code">
+            <input id="digit-1" aria-label="Digit 1" inputmode="numeric" maxlength="1" autocomplete="one-time-code"
+              autofocus>
+            <input aria-label="Digit 2" inputmode="numeric" maxlength="1">
+            <input aria-label="Digit 3" inputmode="numeric" maxlength="1">
+            <input aria-label="Digit 4" inputmode="numeric" maxlength="1">
+            <input aria-label="Digit 5" inputmode="numeric" maxlength="1">
+            <input aria-label="Digit 6" inputmode="numeric" maxlength="1">
+          </div>
+          <p class="status" id="status" aria-live="polite">A text message with your code is on its way.</p>
+          <button class="verify" type="submit">Verify phone number <span aria-hidden="true">→</span></button>
+        </form>
+        <div class="resend-row"><span>Didn't get a text?</span><button id="resend" type="button">Resend code</button>
+        </div>
+        <p class="privacy-note">Your number is only used to secure your account.</p>
+      </div>
+    </div>
+  </section>
+</body>
+
+</html>
